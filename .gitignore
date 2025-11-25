@@ -1,0 +1,33 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment
+venv/
+.env/
+.env*/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Model weights / results
+results/
+*.h5
+*.hdf5
+*.pt
+*.pth
+*.ckpt
+
+# Logs
+*.log
+
+# Data folders
+data/
+datasets/
+*.csv
+*.zip
+
+# VS Code settings
+.vscode/
